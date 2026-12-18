@@ -98,7 +98,7 @@ function App() {
               <Route path="/new" element={<New />} />
               <Route path="/diary/:id" element={<Diary />} />
               <Route path="/edit/:id" element={<Edit />} />
-              <Route path="/Stats" element={<Stats />}/>
+              <Route path="/stats" element={<Stats />}/>
             </Routes>
             <BottomBar/>
           </div>
