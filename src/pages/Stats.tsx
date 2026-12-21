@@ -67,7 +67,7 @@ const Stats = () => {
             <Header title="통계" leftChild={<Button text={"뒤로 가기"} onClick={goBack} />} />
             <div className="period_toggle">
                 {PeriodOptionList.map((it) => (
-                    <Button key={it.value} text={it.name} aria-pressed={period === it.value ? "on" : ""} className={period === it.value ? "on" : ""} onClick={() => setPeriod(it.value)} />
+                    <Button key={it.value} text={it.name} pressed={period === it.value} className={period === it.value ? "on" : ""} onClick={() => setPeriod(it.value)} />
                 ))}
             </div>
             <EmotionBarChart counts={emotionCounts}/>
